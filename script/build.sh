@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Pfad zum Quellcode
-SRC="$HOME/dev/cool/main.go"
+SRC="$HOME/dev/voidroot/cool/main.go"
 
 # Zielordner
 TARGET="$HOME/go/bin"
