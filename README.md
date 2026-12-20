@@ -163,3 +163,9 @@ cool [command] --help
 ```bash
 cool deploy --help
 ```
+
+## Handover
+
+For whoever takes this project over. Checked 2026-12-20.
+
+Only a convenience: everything it does can be done in the Coolify dashboard.
